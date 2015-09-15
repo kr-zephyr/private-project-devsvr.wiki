@@ -1,4 +1,4 @@
-## 2015.09.15
+## ver. 2015.09.15
 - Property를 개발 장비에서만 가지고 VCS에 등록하지 않는 형태로 진행.
 - Maven builder를 이용하여 build 시 특정 위치의 properties를 classpath로 이동시킨 후 WAR로 생성하는 방법 사용 중
 - WAS 기동 시 Classpath를 추가해서 Build되어 변화하는 Web Application에 종속적이지 않게 하는 방법도 있긴 하지만 Property가 업데이트될 시 deploy 때 빼먹을 가능성이 있음
