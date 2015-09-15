@@ -1,1 +1,1 @@
-Welcome to the private-project-devsvr wiki!
+개발하면서 처리한 이런저런 방법들을 써볼 예정입니다.
