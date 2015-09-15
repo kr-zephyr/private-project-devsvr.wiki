@@ -4,5 +4,5 @@
 - WAS 기동 시 Classpath를 추가해서 Build되어 변화하는 Web Application에 종속적이지 않게 하는 방법도 있긴 하지만 Property가 업데이트될 시 deploy 때 빼먹을 가능성이 있음
 
 > - 구현된 참고 소스 위치
-> - https://github.com/kr-zephyr/private-project-devsvr/blob/master/pom.xml line.130 ~ 132
-> - https://github.com/kr-zephyr/private-project-devsvr/blob/master/src/main/java/com/sz21c/common/config/mybatis/MyBatisConfig.java line.21
+> - https://github.com/kr-zephyr/private-project-devsvr/blob/master/pom.xml#L130-L132
+> - https://github.com/kr-zephyr/private-project-devsvr/blob/master/src/main/java/com/sz21c/common/config/mybatis/MyBatisConfig.java#L21
